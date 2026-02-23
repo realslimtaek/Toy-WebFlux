@@ -1,0 +1,12 @@
+spring:
+  r2dbc:
+    url: ${DB}
+    username: ${USERNAME}
+    password: ${PASSWORD}
+    properties:
+      fetchSize: 1000
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+    org.springframework.data.r2dbc: DEBUG
